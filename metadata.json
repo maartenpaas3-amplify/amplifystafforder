@@ -1,0 +1,6 @@
+{
+  "name": "Artigiano Staff Order",
+  "description": "Application mobile de prise de commande en salle pour le personnel d'Artigiano, synchronisée avec l'écran de cuisine en temps réel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
